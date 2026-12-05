@@ -336,21 +336,10 @@ Web Store listing. The support and privacy pages cover both browsers.
   never sends anything anywhere, and these pages say they load nothing from other sites.
 - **Never rename or remove `/nope/privacy/` or `/nope/support/`** once they are
   registered in App Store Connect or the Chrome Web Store.
-- `/nope/` is the landing page (App Store Connect "Marketing URL"). **Both stores are
-  live** (Chrome 2026-10-30, App Store 2026-11-01), so the hero carries two buttons —
-  `Download on the App Store` (`.cta`) and `Add to Chrome` (`.cta--alt`, the outlined
-  one) — and the line under them names both stores. Nothing on the site says "coming
-  soon" any more; if you find such a line, it is stale. The `.cta` label colour is
-  `var(--background)`, not a fixed colour, so it stays readable when dark mode flips
-  `--accent` to the light mint.
-  Do not say the site "never loads" a blocked site: in Safari, enforcement runs off
-  tab updates, so the page can flash first (antidoomscroll SF0/SF1). Its screenshots in `screens/` are the iPhone App Store set from
-  `npm run screenshots` in `prototype/antidoomscroll`, resized to 414×900 JPEGs.
-  It links to the launch post on X as a plain link, never an embed: X's embed script
-  would be a third-party request.
-
-**Product facts — keep these identical here, in the store listings and in the extension:**
-
+- `/nope/` redirects to `https://usenope.com/` (2026-12-05), Nope's own domain, which carries the
+  landing page and the Nope Pro page. Keep it a redirect: a second copy of the landing page here
+  drifted and lost Nope Pro. `/nope/privacy/` and `/nope/support/` stay here, because both stores
+  link them; their Nope logo links to usenope.com.
 - Store title: **Nope – Pause Distracting Sites**. Free. Safari on iPhone, iPad and
   Mac, and Chrome on a computer.
 - App Store ID `6826816204` → `https://apps.apple.com/app/id6826816204` (approved
